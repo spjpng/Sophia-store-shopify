@@ -195,7 +195,7 @@
         "template--15086485504087__b1fc9715-3bfd-4f32-bc43-4848e8597d59-button-1": {
           "type": "button",
           "settings": {
-            "button_label": "GET YOURS HERE!",
+            "button_label": "Try It Out!",
             "button_link": "shopify://products/how-to-animate",
             "button_style_secondary": false
           }
