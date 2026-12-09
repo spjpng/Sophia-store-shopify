@@ -127,7 +127,8 @@
       "settings": {
         "title": "",
         "heading_size": "h2",
-        "image_width": "half",
+        "image_width": "third",
+        "image_width_mobile": "full",
         "image_ratio": "adapt",
         "columns_desktop": 3,
         "column_alignment": "center",
@@ -343,6 +344,7 @@
         "title": "",
         "heading_size": "h1",
         "image_width": "third",
+        "image_width_mobile": "same",
         "image_ratio": "adapt",
         "columns_desktop": 3,
         "column_alignment": "center",
