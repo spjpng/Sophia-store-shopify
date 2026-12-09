@@ -154,14 +154,14 @@
         "template--15086485667927__b02255d2-b2e0-4cba-bbf4-e04506097ca3-heading-1": {
           "type": "heading",
           "settings": {
-            "heading": "",
+            "heading": "INSTANT DOWNLOAD",
             "heading_size": "h1"
           }
         },
         "template--15086485667927__b02255d2-b2e0-4cba-bbf4-e04506097ca3-text-1": {
           "type": "text",
           "settings": {
-            "text": "<p>Use Body Text To Talk About The Topic Of \"Main Benefit #1\". To Capture The Buyers Attention, Make The&nbsp;<strong>Main Features / Pros Of The Product </strong>Font <strong>Bold </strong>To <strong>Make Text Stand Out</strong>)</p>",
+            "text": "<p>One download, <strong>everything included</strong>: the <strong>Skill File</strong>, the <strong>Master Prompt</strong>, and a <strong>step-by-step Setup Guide</strong>. <strong>No guesswork</strong>, just <strong>open it and start making videos.</strong></p>",
             "text_style": "body"
           }
         }
@@ -176,7 +176,7 @@
         "desktop_image_width": "medium",
         "layout": "text_first",
         "desktop_content_position": "top",
-        "desktop_content_alignment": "left",
+        "desktop_content_alignment": "center",
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
@@ -334,14 +334,14 @@
         "template--15086485667927__3eb458c1-1b56-4b33-83fd-1c36cd779289-heading-1": {
           "type": "heading",
           "settings": {
-            "heading": "Handle The Objection / Benefit #2",
+            "heading": "&nbsp;<strong>3 Cozy Lighting Moods</strong>&nbsp;",
             "heading_size": "h1"
           }
         },
         "template--15086485667927__3eb458c1-1b56-4b33-83fd-1c36cd779289-text-1": {
           "type": "text",
           "settings": {
-            "text": "<p>What <strong>Questions/Concerns</strong> Would Your Customer Have?</p><p>Answer That <strong>In</strong> <strong>Details</strong> To Convert Them From Customer <strong>→ </strong>Buyer...</p>",
+            "text": "<p><strong>Day, sunset, or night</strong>: switch the mood in seconds. Every scene gets that <strong>warm, cozy glow</strong> that keeps viewers watching.</p>",
             "text_style": "body"
           }
         }
@@ -356,7 +356,7 @@
         "desktop_image_width": "medium",
         "layout": "image_first",
         "desktop_content_position": "top",
-        "desktop_content_alignment": "left",
+        "desktop_content_alignment": "center",
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
@@ -372,14 +372,14 @@
         "template--15086485667927__9cd4065a-1a98-4b0d-a54d-43d22ce98e5a-heading-1": {
           "type": "heading",
           "settings": {
-            "heading": "Main Benefit #3",
+            "heading": "&nbsp;<strong>Every Detail, Already Perfected</strong>&nbsp;",
             "heading_size": "h1"
           }
         },
         "template--15086485667927__9cd4065a-1a98-4b0d-a54d-43d22ce98e5a-text-1": {
           "type": "text",
           "settings": {
-            "text": "<p>Use Body Text To Talk About The Topic Of \"Main Benefit #1\". To Capture The Buyers Attention, Make The <strong>Main Features / Pros Of The Product </strong>Font <strong>Bold </strong>To <strong>Make Text Stand Out</strong>)</p>",
+            "text": "<p>We spent <strong>2 weeks</strong> dialing in every detail so you don't have to. Go from <strong>basic stick figures</strong> to <strong>polished, scroll-stopping scenes</strong> on your <strong>first try.</strong></p><p></p>",
             "text_style": "body"
           }
         }
@@ -394,7 +394,7 @@
         "desktop_image_width": "medium",
         "layout": "text_first",
         "desktop_content_position": "top",
-        "desktop_content_alignment": "left",
+        "desktop_content_alignment": "center",
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
