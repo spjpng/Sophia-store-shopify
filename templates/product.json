@@ -417,7 +417,7 @@
         "text_j4QwiG": {
           "type": "text",
           "settings": {
-            "text": "<p>Your <strong>content deserves</strong> to stand out, and Cozy Cartoon Shorts™ delivers just that. Packed with <strong>ready-to-use prompts</strong>, <strong>step-by-step instructions</strong>, and <strong>plug-and-play files</strong>, this kit <strong>gives your videos the warm, scroll-stopping feel that keeps viewers watching.</strong></p><p></p>"
+            "text": "<p>Your <strong>content deserves</strong> to stand out, and Cozy Cartoon Shorts™ Is Packed with <strong>Ready to use prompts</strong>, <strong>Step by Step instructions</strong>, and <strong>plug-and-play files</strong>, this kit <strong>gives your videos the warm, scroll-stopping feel that keeps viewers watching.</strong></p><p></p>"
           }
         }
       },
@@ -470,27 +470,27 @@
         "template--15086485667927__b34ce4ac-4fe8-426f-835c-794725f20a63-collapsible_row-3": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "*Question 1 About Product*",
+            "heading": "How do I get my kit?",
             "icon": "question_mark",
-            "row_content": "",
+            "row_content": "<p>Right after checkout, you'll get an <strong>instant download link</strong> on the confirmation page and in your email.</p>",
             "page": ""
           }
         },
         "template--15086485667927__b34ce4ac-4fe8-426f-835c-794725f20a63-collapsible_row-4": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "*Question 2 About Product*",
+            "heading": "Do I need editing experience?",
             "icon": "question_mark",
-            "row_content": "",
+            "row_content": "<p><strong>Nope.</strong> The Setup Guide walks you through everything <strong>step by step.</strong></p>",
             "page": ""
           }
         },
         "263adf61-74bb-443b-aeb7-12210312b231": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "*Question 3 About Product*",
+            "heading": "What models is it compatible with?",
             "icon": "question_mark",
-            "row_content": "",
+            "row_content": "<p>The Skill File runs in <strong>Claude</strong>, and the Master Prompt works in <strong>any AI chat</strong>.</p>",
             "page": ""
           }
         },
@@ -506,9 +506,9 @@
         "template--15086485667927__b34ce4ac-4fe8-426f-835c-794725f20a63-collapsible_row-1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "How fast is shipping?",
+            "heading": "Can I post the videos I make?",
             "icon": "question_mark",
-            "row_content": "",
+            "row_content": "<p><strong>Yes.</strong> Everything you create is <strong>yours to post</strong> on TikTok, YouTube Shorts, and Reels.</p>",
             "page": ""
           }
         }
