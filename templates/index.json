@@ -112,7 +112,7 @@
         "template--15086485504087__2a0e1f0b-df3e-4fbe-8d72-57a1bf5ca000-column-1": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/verifi_250.webp",
+            "image": "shopify://shop_images/veri_blue_f708c476-29c0-40f7-ab70-edfcbbccaa51.png",
             "title": "- Verified Buyer -",
             "text": "<p>\"This is the best product ever! I recommended this to all my friends & they went ahead & bought one too! 10/10\"</p><h2>★★★★★</h2><p>- Jackie T.</p>",
             "link_label": "",
@@ -123,6 +123,7 @@
       "block_order": [
         "template--15086485504087__2a0e1f0b-df3e-4fbe-8d72-57a1bf5ca000-column-1"
       ],
+      "name": "Multicolumn veri",
       "settings": {
         "title": "",
         "heading_size": "h2",
