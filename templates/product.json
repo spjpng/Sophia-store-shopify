@@ -499,7 +499,7 @@
           "settings": {
             "heading": "How can I get in contact?",
             "icon": "question_mark",
-            "row_content": "",
+            "row_content": "<p>Email us at [privaterely@gmail.com] and we'll get back to you <strong>within 24 hours.</strong></p>",
             "page": ""
           }
         },
