@@ -241,34 +241,34 @@
         "padding_bottom": 28
       }
     },
-    "59b425d5-50be-4421-a5fe-19d951a8772b": {
+    "rich_text_kWz3mL": {
       "type": "rich-text",
       "blocks": {
-        "template--15086485667927__59b425d5-50be-4421-a5fe-19d951a8772b-heading-1": {
+        "heading_i9wxkk": {
           "type": "heading",
           "settings": {
-            "heading": "Why People Love (Brand Name)<strong>™</strong>",
+            "heading": "Why People Love Scroll & Tell<strong>™</strong>",
             "heading_size": "h1"
           }
         },
-        "50d41fcb-5019-42cd-a0de-1570d7f4d5ac": {
+        "text_jJqPWX": {
           "type": "text",
           "settings": {
-            "text": "<p>Based on 5,000+ ★★★★★ Reviews...</p>"
+            "text": "<p>Based on 167+ ★★★★★ Reviews...</p>"
           }
         }
       },
       "block_order": [
-        "template--15086485667927__59b425d5-50be-4421-a5fe-19d951a8772b-heading-1",
-        "50d41fcb-5019-42cd-a0de-1570d7f4d5ac"
+        "heading_i9wxkk",
+        "text_jJqPWX"
       ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
         "color_scheme": "accent-1",
         "full_width": true,
-        "padding_top": 36,
-        "padding_bottom": 0
+        "padding_top": 40,
+        "padding_bottom": 52
       }
     },
     "ad6cb685-ae7d-43b6-96ae-cba183e699ed": {
@@ -601,7 +601,7 @@
     "894895de-c4b5-454b-a966-c08c0e4ccf21",
     "92f93402-00b5-4032-90e7-6417ac7450e8",
     "related-products",
-    "59b425d5-50be-4421-a5fe-19d951a8772b",
+    "rich_text_kWz3mL",
     "ad6cb685-ae7d-43b6-96ae-cba183e699ed",
     "3eb458c1-1b56-4b33-83fd-1c36cd779289",
     "9cd4065a-1a98-4b0d-a54d-43d22ce98e5a",
