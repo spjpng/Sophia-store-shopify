@@ -50,11 +50,11 @@
           "type": "icon-with-text",
           "settings": {
             "layout": "horizontal",
-            "icon_1": "truck",
+            "icon_1": "lightning_bolt",
             "heading_1": "&nbsp;Instant Download&nbsp;",
             "icon_2": "lock",
             "heading_2": "Secure Checkout",
-            "icon_3": "return",
+            "icon_3": "heart",
             "heading_3": "&nbsp;Our Guarantee&nbsp;"
           }
         },
