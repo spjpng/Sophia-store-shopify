@@ -9,8 +9,8 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/2nddropify.png",
-    "logo_width": 150,
+    "logo": "shopify://shop_images/Gemini_Generated_Image_e0nidue0nidue0ni.png",
+    "logo_width": 60,
     "type_header_font": "poppins_n7",
     "heading_scale": 100,
     "type_body_font": "poppins_n4",
@@ -145,7 +145,7 @@
     "color_schemes": {
       "background-1": {
         "settings": {
-          "background": "#ffffff",
+          "background": "#FFFFFF",
           "background_gradient": "",
           "text": "#000000",
           "button": "#3a6bcc",
@@ -190,7 +190,7 @@
       "accent-2": {
         "settings": {
           "background": "#3a6bcc",
-          "background_gradient": "linear-gradient(66deg, rgba(58, 107, 204, 1) 43%, rgba(90, 66, 236, 1) 62%)",
+          "background_gradient": "linear-gradient(66deg, rgba(231, 62, 129, 1) 39%, rgba(40, 9, 66, 1) 99%)",
           "text": "#ffffff",
           "button": "#ffffff",
           "button_label": "#3a6bcc",
