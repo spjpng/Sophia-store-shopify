@@ -207,6 +207,7 @@
         "template--15086485504087__b1fc9715-3bfd-4f32-bc43-4848e8597d59-button-1"
       ],
       "settings": {
+        "image": "shopify://shop_images/Box_stuff_included_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
