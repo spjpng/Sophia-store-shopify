@@ -70,7 +70,7 @@
           "settings": {
             "heading": "How it works?",
             "icon": "question_mark",
-            "content": "<p>Instant download: Grab your Scroll and Tell kit right after purchase and start creating in seconds.</p>",
+            "content": "<p><strong>Instant download</strong>: Grab your Scroll and Tell kit right after purchase and start creating in <strong>seconds</strong>.</p>",
             "page": ""
           }
         },
@@ -79,7 +79,7 @@
           "settings": {
             "heading": "Secure Checkout",
             "icon": "heart",
-            "content": "<p>Shop with confidence. Our SSL encryption and secure servers keep your purchase 100% protected.</p>",
+            "content": "<p>Shop with <strong>confidence</strong>. Our SSL encryption and secure servers keep your purchase <strong>100% protected.</strong></p>",
             "page": ""
           }
         },
@@ -318,7 +318,7 @@
           "type": "column",
           "settings": {
             "title": "&nbsp;ENHANCE YOUR VIDEOS",
-            "text": "<p>Scroll and Tell's ability to craft warm, comforting animated stories that grab attention and keep viewers watching, solidifying Scroll and Tell's reputation as a standout creator in the cozy cartoon community.</p>",
+            "text": "<p>Scroll and Tell's ability to craft warm, comforting animated stories that<strong> grab attention and keep viewers watching</strong>, solidifying Scroll and Tell's reputation as a <strong>standout creator</strong> in the cozy cartoon community.</p>",
             "link_label": "",
             "link": ""
           }
@@ -608,7 +608,7 @@
         "ai_gen_block_215a788_REP3BQ": {
           "type": "ai_gen_block_215a788",
           "settings": {
-            "image_1": "shopify://shop_images/Product_Image_1_1.png",
+            "image_1": "shopify://shop_images/IMG_9665.png",
             "image_2": "shopify://shop_images/Statistics.png",
             "image_3": "shopify://shop_images/Lighting.png",
             "image_4": "shopify://shop_images/B4_and_After.png",
