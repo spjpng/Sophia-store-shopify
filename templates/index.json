@@ -281,7 +281,7 @@
         "template--15086485504087__1ade3f73-b109-4e1e-ad44-7ecc8fff1d00-heading-1": {
           "type": "heading",
           "settings": {
-            "heading": "Why People Love Scroll & Tell™",
+            "heading": "Why People Love Scroll & Tell<strong>™</strong>",
             "heading_size": "h1"
           }
         },
@@ -311,8 +311,8 @@
         "template--15086485504087__b9a18a18-e430-4fb4-854a-335cae18cd9c-column-1": {
           "type": "column",
           "settings": {
-            "title": "24/7 CUSTOMER SUPPORT",
-            "text": "<p>We offer instant customer support when you need help!</p>",
+            "title": "&nbsp;ENHANCE YOUR VIDEOS",
+            "text": "<p>Scroll and Tell's ability to craft warm, comforting animated stories that grab attention and keep viewers watching, solidifying Scroll and Tell's reputation as a standout creator in the cozy cartoon community.</p>",
             "link_label": "",
             "link": ""
           }
@@ -320,8 +320,8 @@
         "template--15086485504087__b9a18a18-e430-4fb4-854a-335cae18cd9c-column-2": {
           "type": "column",
           "settings": {
-            "title": "MONEY BACK GUARANTEE",
-            "text": "<p>Your 100% covered. We are extremely confident in (Product™) & we offer free returns within 365 days of your order if you don't like it!</p>",
+            "title": "&nbsp;SCROLL & TELL GUARANTEE",
+            "text": "<p>You're 100% covered. We spent 2 weeks <strong>crafting and refining&nbsp;</strong></p><p><a href=\"/products/how-to-animate\" title=\"how to animate\">Cozy Cartoon Shorts™</a>, and we're <strong>extremely confident you'll love it</strong>. If it's not right for you, we'll make it right.</p>",
             "link_label": "",
             "link": ""
           }
@@ -329,8 +329,8 @@
         "template--15086485504087__b9a18a18-e430-4fb4-854a-335cae18cd9c-column-3": {
           "type": "column",
           "settings": {
-            "title": "2,678+ CUSTOMERS!",
-            "text": "<p>We proudly have 2,678+ happy customers since our launch in 2026!</p>",
+            "title": "ABOUT ME",
+            "text": "<p>Scroll and Tell, 22 Year Old Creator From The United States<strong>. I Started Just 2 Weeks Ago</strong> And Hit Over <strong>112,300+</strong> Views And 300+ Hours Of Watch Time. Now We're Sharing The Exact Prompts, Files, And Instructions Behind It So You Can Do The Same.</p>",
             "link_label": "",
             "link": ""
           }
