@@ -12,6 +12,12 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "custom_liquid_wMcA3k": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p style=\"font-size:14px; margin:0; padding:0; color:black;\">\n    <span style=\"height:8px; width:8px; background-color:#dc143c; border-radius:50%; display:inline-block; animation:blinking 1.5s infinite;\"></span>\n    <span style=\"color:#dc143c;\">Note:</span> Only <span style=\"font-weight:bold;\">7</span> units left in stock\n</p>\n\n<style>\n@keyframes blinking {\n    0% { opacity: 1.0; }\n    50% { opacity: 0.0; }\n    100% { opacity: 1.0; }\n}\n</style>"
+          }
+        },
         "title": {
           "type": "title",
           "settings": {}
@@ -79,7 +85,7 @@
         "e3f541c0-8fbd-4937-962d-459921154f37": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Scroll and Tell Effect",
+            "heading": "The Cozyl Effect",
             "icon": "heart",
             "content": "<p>You're 100% covered. We spent <strong>2 weeks</strong> perfecting this kit, and we're <strong>extremely confident you'll love it.</strong></p>",
             "page": ""
@@ -87,6 +93,7 @@
         }
       },
       "block_order": [
+        "custom_liquid_wMcA3k",
         "title",
         "price",
         "3bee16aa-d0a2-443d-aeda-c631d4493f7e",
@@ -162,7 +169,7 @@
         "template--15086485667927__b02255d2-b2e0-4cba-bbf4-e04506097ca3-text-1": {
           "type": "text",
           "settings": {
-            "text": "<p>One download, <strong>everything included</strong>: the <strong>Skill File</strong>, the <strong>Master Prompt</strong>, and a <strong>step-by-step Setup Guide</strong>. Just open it<strong> </strong>and <strong>start making videos.</strong></p>",
+            "text": "<p><strong>Everything included</strong>: the <strong>Skill File</strong>, the <strong>Master Prompt</strong>, and a <strong>step-by-step Setup Guide</strong>. Just open it<strong> </strong>and <strong>start making videos.</strong></p>",
             "text_style": "body"
           }
         }
