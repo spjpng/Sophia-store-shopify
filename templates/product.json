@@ -72,7 +72,7 @@
           "settings": {
             "heading": "Secure Checkout",
             "icon": "heart",
-            "content": "",
+            "content": "<p>Shop with confidence. Our SSL encryption and secure servers keep your purchase 100% protected.</p>",
             "page": ""
           }
         },
