@@ -179,14 +179,14 @@
         "template--15086485504087__b1fc9715-3bfd-4f32-bc43-4848e8597d59-heading-1": {
           "type": "heading",
           "settings": {
-            "heading": "Product Benefit Here*",
-            "heading_size": "h0"
+            "heading": "Create Professional Videos&nbsp;",
+            "heading_size": "h1"
           }
         },
         "template--15086485504087__b1fc9715-3bfd-4f32-bc43-4848e8597d59-text-1": {
           "type": "text",
           "settings": {
-            "text": "<p>Write A Short Text About Your Product Here. <strong>Bold</strong> The Words That <strong>Stand Out</strong> To <strong>Increase</strong> <strong>Higher</strong> <strong>Likelyhood Of Converting </strong>The Customer.</p>",
+            "text": "<p><br/>Turn your ideas into <strong>studio-quality animation</strong> in <strong>minutes</strong>, <strong>not hours</strong>. No editing experience needed.&nbsp;<br/><br/></p>",
             "text_style": "subtitle"
           }
         },
@@ -209,7 +209,7 @@
         "desktop_image_width": "medium",
         "layout": "image_first",
         "desktop_content_position": "middle",
-        "desktop_content_alignment": "right",
+        "desktop_content_alignment": "center",
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
