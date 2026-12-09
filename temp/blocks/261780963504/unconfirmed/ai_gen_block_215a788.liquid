@@ -1,0 +1,176 @@
+{% doc %}
+  @prompt
+    Create a section with an infinite auto-scrolling image carousel (marquee style).
+    
+    - 8 image pickers, in this order: Product Image, Statistics, Lighting, Before and After, Video Collage, Characters, Box (Stuff Included), Voice.
+    - Images are square (1:1). Show all of them at the same size with rounded corners (16px) and a 20px gap between them.
+    - The row moves continuously from right to left at a slow, steady speed with no pauses, no snapping, and no jump when it restarts. Duplicate the image set so the loop is seamless and never shows an empty gap.
+    - Use a CSS transform animation (translateX, linear timing, infinite) so the motion stays smooth.
+    - Pause the animation when a visitor hovers over it on desktop.
+    - Add a speed setting (seconds per full loop, default 45) and an image size setting (default 320px desktop, 220px mobile).
+    - Full width, no arrows, no dots, no text overlay. Background transparent so it matches the page.
+    - If the visitor has "reduce motion" turned on, show the images as a static, horizontally scrollable row instead., Add padding settings to this carousel section without changing anything else:
+    
+    - "Top padding" slider: 0 to 100px, step 4, default 40px.
+    - "Bottom padding" slider: 0 to 100px, step 4, default 40px.
+    - On mobile, use 75% of those values.
+    - Apply the padding to the section wrapper, outside the scrolling row, so the animation and loop stay exactly the same.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-image-marquee-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    padding-top: {{ block.settings.top_padding }}px;
+    padding-bottom: {{ block.settings.bottom_padding }}px;
+  }
+
+  .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__viewport {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__track {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    animation: ai-image-marquee-scroll-{{ ai_gen_id }} {{ block.settings.loop_duration }}s linear infinite;
+    will-change: transform;
+  }
+
+  .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__set {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 20px;
+  }
+
+  .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__item {
+    display: block;
+    flex: 0 0 {{ block.settings.image_size_desktop }}px;
+    width: {{ block.settings.image_size_desktop }}px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+
+  .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__item img,
+  .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__item svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__item svg {
+    background: #f4f4f4;
+  }
+
+  @keyframes ai-image-marquee-scroll-{{ ai_gen_id }} {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-50% - 10px)); }
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ai-image-marquee-{{ ai_gen_id }}:hover .ai-image-marquee__track {
+      animation-play-state: paused;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-image-marquee-{{ ai_gen_id }} {
+      padding-top: calc({{ block.settings.top_padding }}px * 0.75);
+      padding-bottom: calc({{ block.settings.bottom_padding }}px * 0.75);
+    }
+
+    .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__item {
+      flex-basis: {{ block.settings.image_size_mobile }}px;
+      width: {{ block.settings.image_size_mobile }}px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__viewport {
+      overflow-x: auto;
+      scrollbar-width: thin;
+      overscroll-behavior-x: contain;
+    }
+
+    .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__track {
+      animation: none;
+      will-change: auto;
+    }
+
+    .ai-image-marquee-{{ ai_gen_id }} .ai-image-marquee__set--duplicate {
+      display: none;
+    }
+  }
+{% endstyle %}
+
+<div class="ai-image-marquee-{{ ai_gen_id }}" style="width: {{ block.settings.desktop_width_percent }}%;" {{ block.shopify_attributes }}>
+  <div class="ai-image-marquee__viewport" aria-label="Scrolling image gallery">
+    <div class="ai-image-marquee__track">
+      <div class="ai-image-marquee__set">
+        {% for i in (1..8) %}
+          {% liquid
+            assign image_key = 'image_' | append: i
+            assign image = block.settings[image_key]
+          %}
+          <div class="ai-image-marquee__item">
+            {% if image != blank %}
+              <img src="{{ image | image_url: width: 800 }}" alt="{{ image.alt | escape }}" width="{{ image.width }}" height="{{ image.height }}" loading="lazy">
+            {% else %}
+              <div class="ai-image-marquee__placeholder">{{ 'image' | placeholder_svg_tag }}</div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+      <div class="ai-image-marquee__set ai-image-marquee__set--duplicate" aria-hidden="true">
+        {% for i in (1..8) %}
+          {% liquid
+            assign image_key = 'image_' | append: i
+            assign image = block.settings[image_key]
+          %}
+          <div class="ai-image-marquee__item">
+            {% if image != blank %}
+              <img src="{{ image | image_url: width: 800 }}" alt="" width="{{ image.width }}" height="{{ image.height }}" loading="lazy">
+            {% else %}
+              <div class="ai-image-marquee__placeholder">{{ 'image' | placeholder_svg_tag }}</div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Image marquee",
+  "settings": [
+    { "type": "header", "content": "Images" },
+    { "type": "image_picker", "id": "image_1", "label": "Product Image" },
+    { "type": "image_picker", "id": "image_2", "label": "Statistics" },
+    { "type": "image_picker", "id": "image_3", "label": "Lighting" },
+    { "type": "image_picker", "id": "image_4", "label": "Before and After" },
+    { "type": "image_picker", "id": "image_5", "label": "Video Collage" },
+    { "type": "image_picker", "id": "image_6", "label": "Characters" },
+    { "type": "image_picker", "id": "image_7", "label": "Box (Stuff Included)" },
+    { "type": "image_picker", "id": "image_8", "label": "Voice" },
+    { "type": "header", "content": "Layout and motion" },
+    { "type": "range", "id": "desktop_width_percent", "label": "Desktop width", "min": 50, "max": 100, "step": 5, "unit": "%", "default": 100 },
+    { "type": "range", "id": "loop_duration", "label": "Seconds per loop", "min": 20, "max": 90, "step": 5, "unit": "s", "default": 45 },
+    { "type": "range", "id": "image_size_desktop", "label": "Desktop image size", "min": 200, "max": 500, "step": 10, "unit": "px", "default": 320 },
+    { "type": "range", "id": "image_size_mobile", "label": "Mobile image size", "min": 120, "max": 320, "step": 10, "unit": "px", "default": 220 },
+    { "type": "header", "content": "Padding" },
+    { "type": "range", "id": "top_padding", "label": "Top padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 40 },
+    { "type": "range", "id": "bottom_padding", "label": "Bottom padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 40 }
+  ],
+  "presets": [
+    { "name": "Image marquee" }
+  ],
+  "tag": null,
+  "class": "image-marquee-block"
+}
+{% endschema %}
