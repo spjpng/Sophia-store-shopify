@@ -244,6 +244,34 @@
         "padding_bottom": 28
       }
     },
+    "image_banner_jBKECj": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_LCzNKJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_LCzNKJ"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/banner_of_truth_sofi_512c6182-ef06-41fa-99e7-ea1fed912c18.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
     "rich_text_kWz3mL": {
       "type": "rich-text",
       "blocks": {
@@ -635,6 +663,7 @@
     "894895de-c4b5-454b-a966-c08c0e4ccf21",
     "92f93402-00b5-4032-90e7-6417ac7450e8",
     "related-products",
+    "image_banner_jBKECj",
     "rich_text_kWz3mL",
     "multicolumn_xaRgpL",
     "3eb458c1-1b56-4b33-83fd-1c36cd779289",
