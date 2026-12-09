@@ -15,15 +15,15 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "The #1 Product™",
-            "heading_size": "h0"
+            "heading": "&nbsp;Cozy Cartoon Shorts™&nbsp;",
+            "heading_size": "h1"
           }
         },
         "e62406f3-194d-4849-a414-48c082505231": {
           "type": "text",
           "settings": {
-            "text": "(optional text/slogan)",
-            "text_style": "body"
+            "text": "&nbsp;Make viral cartoon videos in minutes.&nbsp;",
+            "text_style": "caption-with-letter-spacing"
           }
         },
         "button": {
