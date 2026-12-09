@@ -216,3 +216,47 @@
     display: list-item;
   }
 }
+
+/* Image width on mobile (overrides the desktop image width below 750px) */
+@media screen and (max-width: 749px) {
+  .multicolumn .multicolumn-list__item .multicolumn-card__image-wrapper[data-mobile-width] {
+    width: auto;
+    padding-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    overflow: visible;
+  }
+
+  .multicolumn .multicolumn-list__item .multicolumn-card__image-wrapper[data-mobile-width='third'] {
+    width: 33%;
+  }
+
+  .multicolumn .multicolumn-list__item .multicolumn-card__image-wrapper[data-mobile-width='half'] {
+    width: 50%;
+  }
+
+  .multicolumn .multicolumn-list__item .multicolumn-card__image-wrapper[data-mobile-spacing] {
+    padding-top: 2.5rem;
+    margin-left: 2.5rem;
+    margin-right: 2.5rem;
+  }
+
+  .multicolumn.background-none .multicolumn-list__item .multicolumn-card__image-wrapper[data-mobile-spacing] {
+    padding: 0;
+    margin: 0;
+  }
+
+  .multicolumn .multicolumn-list__item.center .multicolumn-card__image-wrapper[data-mobile-width='third'],
+  .multicolumn .multicolumn-list__item.center .multicolumn-card__image-wrapper[data-mobile-width='half'] {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .multicolumn .multicolumn-card > .multicolumn-card__image-wrapper[data-mobile-width='full']:not([data-mobile-spacing]) {
+    border-top-left-radius: calc(var(--text-boxes-radius) - var(--text-boxes-border-width));
+    border-top-right-radius: calc(var(--text-boxes-radius) - var(--text-boxes-border-width));
+    overflow: hidden;
+  }
+}
