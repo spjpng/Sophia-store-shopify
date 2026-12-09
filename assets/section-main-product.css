@@ -780,6 +780,16 @@ a.product__text {
     display: block;
     width: 100%;
   }
+
+  .product__media-list .product-media-container .product__modal-opener--video,
+  .product__media-list .product-media-container .product__modal-opener--external_video {
+    display: none;
+  }
+
+  .product__media-list .product-media-container .deferred-media[data-autoplay] {
+    display: block;
+    width: 100%;
+  }
 }
 
 .product-media-modal__content > * {

@@ -34,6 +34,10 @@
   display: none;
 }
 
+.deferred-media[data-autoplay] .deferred-media__poster-button {
+  display: none;
+}
+
 .deferred-media__poster:focus-visible {
   outline: none;
   box-shadow: 0 0 0 var(--media-border-width) rgba(var(--color-foreground), var(--media-border-opacity)),

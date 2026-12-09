@@ -586,13 +586,23 @@ customElements.define('modal-opener', ModalOpener);
 class DeferredMedia extends HTMLElement {
   constructor() {
     super();
+    if (this.hasAttribute('data-autoplay')) this.loadContent(false);
     const poster = this.querySelector('[id^="Deferred-Poster-"]');
     if (!poster) return;
     poster.addEventListener('click', this.loadContent.bind(this));
   }
 
   loadContent(focus = true) {
-    window.pauseAllMedia();
+    const autoplay = this.hasAttribute('data-autoplay');
+    if (!autoplay) window.pauseAllMedia();
+    if (autoplay && this.getAttribute('loaded')) {
+      const loadedVideo = this.querySelector('video');
+      if (loadedVideo) loadedVideo.play();
+      const youtube = this.querySelector('.js-youtube');
+      if (youtube) youtube.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
+      const vimeo = this.querySelector('.js-vimeo');
+      if (vimeo) vimeo.contentWindow.postMessage('{"method":"play"}', '*');
+    }
     if (!this.getAttribute('loaded')) {
       const content = document.createElement('div');
       content.appendChild(this.querySelector('template').content.firstElementChild.cloneNode(true));
@@ -602,6 +612,7 @@ class DeferredMedia extends HTMLElement {
       if (focus) deferredElement.focus();
       if (deferredElement.nodeName == 'VIDEO' && deferredElement.getAttribute('autoplay')) {
         // force autoplay for safari
+        if (deferredElement.hasAttribute('muted')) deferredElement.muted = true;
         deferredElement.play();
       }
     }

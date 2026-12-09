@@ -84,6 +84,7 @@
     <deferred-media
       class="video-section__media deferred-media no-js-hidden gradient global-media-settings{% if section.settings.full_width %} global-media-settings--full-width{% endif %}{% if fix_ratio %} media-fit-cover{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
       data-media-id="{{ video_id }}"
+      data-autoplay
       {% if poster != null %}
         style="--ratio-percent: {{ 1 | divided_by: poster.aspect_ratio | times: 100 }}%;"
       {% endif %}
@@ -109,15 +110,9 @@
       </button>
       <template>
         {%- if section.settings.video == null and section.settings.video_url != null -%}
-          {%- liquid
-            assign loop = ''
-            if section.settings.enable_video_looping
-              assign loop = '&loop=1&playlist=' | append: video_id
-            endif
-          -%}
           {%- if section.settings.video_url.type == 'youtube' -%}
             <iframe
-              src="https://www.youtube.com/embed/{{ video_id }}?enablejsapi=1&autoplay=1{{ loop }}"
+              src="https://www.youtube.com/embed/{{ video_id }}?enablejsapi=1&autoplay=1&mute=1&loop=1&playlist={{ video_id }}&playsinline=1"
               class="js-youtube"
               allow="autoplay; encrypted-media"
               allowfullscreen
@@ -125,7 +120,7 @@
             ></iframe>
           {%- else -%}
             <iframe
-              src="https://player.vimeo.com/video/{{ video_id }}?autoplay=1{{ loop }}"
+              src="https://player.vimeo.com/video/{{ video_id }}?autoplay=1&muted=1&loop=1&playsinline=1"
               class="js-vimeo"
               allow="autoplay; encrypted-media"
               allowfullscreen
@@ -138,9 +133,10 @@
             | video_tag:
               image_size: '1100x',
               autoplay: true,
-              loop: section.settings.enable_video_looping,
-              controls: true,
-              muted: false
+              muted: true,
+              loop: true,
+              playsinline: true,
+              controls: false
           }}
         {%- endif -%}
       </template>
