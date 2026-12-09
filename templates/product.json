@@ -110,8 +110,8 @@
         "mobile_thumbnails": "hide",
         "hide_variants": false,
         "enable_video_looping": false,
-        "padding_top": 0,
-        "padding_bottom": 12
+        "padding_top": 40,
+        "padding_bottom": 40
       }
     },
     "ff89e435-0fed-46c2-ad60-a488008b6c5b": {
@@ -161,7 +161,7 @@
         "template--15086485667927__b02255d2-b2e0-4cba-bbf4-e04506097ca3-text-1": {
           "type": "text",
           "settings": {
-            "text": "<p>One download, <strong>everything included</strong>: the <strong>Skill File</strong>, the <strong>Master Prompt</strong>, and a <strong>step-by-step Setup Guide</strong>. <strong>No guesswork</strong>, just <strong>open it and start making videos.</strong></p>",
+            "text": "<p>One download, <strong>everything included</strong>: the <strong>Skill File</strong>, the <strong>Master Prompt</strong>, and a <strong>step-by-step Setup Guide</strong>. Just open it<strong> </strong>and <strong>start making videos.</strong></p>",
             "text_style": "body"
           }
         }
