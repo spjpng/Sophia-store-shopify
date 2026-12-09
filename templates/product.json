@@ -109,7 +109,7 @@
         "image_zoom": "none",
         "mobile_thumbnails": "hide",
         "hide_variants": false,
-        "enable_video_looping": false,
+        "enable_video_looping": true,
         "padding_top": 40,
         "padding_bottom": 40
       }
