@@ -29,7 +29,7 @@
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "GET YOURS NOW!",
+            "button_label_1": "Try it out !",
             "button_link_1": "shopify://products/how-to-animate",
             "button_style_secondary_1": true,
             "button_label_2": "",
