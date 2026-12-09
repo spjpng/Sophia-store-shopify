@@ -565,6 +565,35 @@
         "padding_bottom": 20
       }
     },
+    "1796796949c127a711": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_215a788_REP3BQ": {
+          "type": "ai_gen_block_215a788",
+          "settings": {
+            "image_1": "shopify://shop_images/Product_Image_1_1.png",
+            "image_2": "shopify://shop_images/Statistics.png",
+            "image_3": "shopify://shop_images/Lighting.png",
+            "image_4": "shopify://shop_images/B4_and_After.png",
+            "image_5": "shopify://shop_images/Video_collage.png",
+            "image_6": "shopify://shop_images/Characters.png",
+            "image_7": "shopify://shop_images/Box_stuff_included_1.png",
+            "image_8": "shopify://shop_images/Voice.png",
+            "desktop_width_percent": 100,
+            "loop_duration": 45,
+            "image_size_desktop": 320,
+            "image_size_mobile": 220,
+            "top_padding": 40,
+            "bottom_padding": 40
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_215a788_REP3BQ"
+      ],
+      "settings": {}
+    },
     "801551d6-dc8e-42be-b835-e65a59501eef": {
       "type": "newsletter",
       "blocks": {
@@ -614,6 +643,7 @@
     "fa279310-43cb-4c46-94e1-2cbabbb8ee4b",
     "b34ce4ac-4fe8-426f-835c-794725f20a63",
     "631f6e87-60aa-48b2-a7e1-6d009b013a07",
+    "1796796949c127a711",
     "801551d6-dc8e-42be-b835-e65a59501eef"
   ]
 }
