@@ -51,11 +51,11 @@
           "settings": {
             "layout": "horizontal",
             "icon_1": "truck",
-            "heading_1": "Fast Shipping",
+            "heading_1": "&nbsp;Instant Download&nbsp;",
             "icon_2": "lock",
             "heading_2": "Secure Checkout",
             "icon_3": "return",
-            "heading_3": "30-Day Returns"
+            "heading_3": "&nbsp;Our Guarantee&nbsp;"
           }
         },
         "a778d8d8-1d0e-4d5c-b6b9-2f340752528e": {
@@ -63,14 +63,14 @@
           "settings": {
             "heading": "How it works?",
             "icon": "question_mark",
-            "content": "<p><br/>Instant download: grab your Scroll and Tell kit right after purchase and start creating in seconds.<br/><br/></p>",
+            "content": "<p>Instant download: grab your Scroll and Tell kit right after purchase and start creating in seconds.</p>",
             "page": ""
           }
         },
         "ffc825cd-e7df-4b25-83ec-9bb52361a38c": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Our Guarantee",
+            "heading": "Secure Checkout",
             "icon": "heart",
             "content": "",
             "page": ""
