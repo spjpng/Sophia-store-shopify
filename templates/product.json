@@ -541,14 +541,14 @@
         "template--15086485667927__631f6e87-60aa-48b2-a7e1-6d009b013a07-heading-1": {
           "type": "heading",
           "settings": {
-            "heading": "What Our Customers Say...",
+            "heading": "&nbsp;See It In Action&nbsp;",
             "heading_size": "h1"
           }
         },
         "2f374779-0f9b-4596-8b46-b78f7e414692": {
           "type": "text",
           "settings": {
-            "text": "<p>(Review App Goes Here)</p>"
+            "text": "<p><br/>Every scene made with Cozy Cartoon Shorts™.<br/><br/></p>"
           }
         }
       },
