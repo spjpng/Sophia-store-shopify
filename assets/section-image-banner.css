@@ -479,3 +479,50 @@
     color: currentColor;
   }
 }
+
+/* Mobile image: the <picture> wrapper is layout-transparent so the image is styled as if it were a direct child */
+.banner__media.media > picture:not(.zoom):not(.deferred-media__poster-button) {
+  display: contents;
+}
+
+.banner__media > picture > img {
+  display: block;
+  max-width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transition: opacity 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.banner__media.animate--fixed > picture > img:not(.zoom),
+.banner__media.animate--zoom-in > picture > img:not(.zoom) {
+  position: fixed;
+  height: 100vh;
+}
+
+.banner__media.animate--zoom-in > picture > img {
+  transition: scale var(--duration-short) linear;
+  scale: var(--zoom-in-ratio);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .banner__media.animate--ambient > picture > img {
+    animation: animateAmbient 30s linear infinite;
+  }
+}
+
+.banner__media-half.animate--fixed:first-child > picture > img,
+.banner__media-half.animate--zoom-in:first-child > picture > img {
+  width: 50%;
+}
+
+@media screen and (max-width: 749px) {
+  .banner--stacked .animate--fixed:first-child > picture > img,
+  .banner--stacked .animate--zoom-in:first-child > picture > img {
+    width: 100%;
+  }
+}
