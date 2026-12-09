@@ -12,10 +12,10 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "custom_liquid_wMcA3k": {
+        "6be97d63-573b-4835-829c-196a84847fef": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{%- assign fomo_label = 'Instant Access:' -%}\n{%- assign fomo_text = 'Start creating in 5 minutes' -%}\n\n<div class=\"fomo-flash\">\n  <span class=\"fomo-dot\"></span>\n  <span class=\"fomo-label\">{{ fomo_label }}</span>&nbsp;<span class=\"fomo-text\">{{ fomo_text }}</span>\n</div>\n\n<style>\n  .fomo-flash {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    white-space: nowrap;\n    font-size: clamp(13px, 3.6vw, 16px);\n    letter-spacing: 0.02em;\n    margin: 12px 0;\n    animation: fomoPulse 2s ease-in-out infinite;\n  }\n  .fomo-dot {\n    flex: none;\n    width: 8px;\n    height: 8px;\n    margin-right: 8px;\n    border-radius: 50%;\n    background: #F7C0DE;\n    animation: fomoDot 2s ease-in-out infinite;\n  }\n  .fomo-label { color: #E73E81; }\n  .fomo-text { color: inherit; }\n  @keyframes fomoPulse {\n    0%, 100% { opacity: 1; }\n    50% { opacity: 0.4; }\n  }\n  @keyframes fomoDot {\n    0%, 100% { background: #F7C0DE; }\n    50% { background: #E73E81; }\n  }\n  @media (prefers-reduced-motion: reduce) {\n    .fomo-flash, .fomo-dot { animation: none; }\n  }\n</style>"
+            "custom_liquid": "<p style=\"font-size:14px; margin:0; padding:0; color:black;\">\n    <span style=\"height:8px; width:8px; background-color:#dc143c; border-radius:50%; display:inline-block; animation:blinking 1.5s infinite;\"></span>\n    <span style=\"color:#dc143c;\">New:</span> Start creating in <span style=\"font-weight:bold;\">5</span> minutes\n</p>\n\n<style>\n@keyframes blinking {\n    0% { opacity: 1.0; }\n    50% { opacity: 0.0; }\n    100% { opacity: 1.0; }\n}\n</style>"
           }
         },
         "title": {
@@ -46,7 +46,7 @@
             "show_gift_card_recipient": true
           }
         },
-        "6be97d63-573b-4835-829c-196a84847fef": {
+        "custom_liquid_mH7rDB": {
           "type": "custom_liquid",
           "settings": {
             "custom_liquid": "<p style=\"font-size:14px; margin:0; padding:0; color:black;\">\n    <span style=\"height:8px; width:8px; background-color:#dc143c; border-radius:50%; display:inline-block; animation:blinking 1.5s infinite;\"></span>\n    <span style=\"color:#dc143c;\">Note:</span> Only <span style=\"font-weight:bold;\">7</span> units left in stock\n</p>\n\n<style>\n@keyframes blinking {\n    0% { opacity: 1.0; }\n    50% { opacity: 0.0; }\n    100% { opacity: 1.0; }\n}\n</style>"
@@ -93,13 +93,13 @@
         }
       },
       "block_order": [
-        "custom_liquid_wMcA3k",
+        "6be97d63-573b-4835-829c-196a84847fef",
         "title",
         "price",
         "3bee16aa-d0a2-443d-aeda-c631d4493f7e",
         "variant_picker",
         "buy_buttons",
-        "6be97d63-573b-4835-829c-196a84847fef",
+        "custom_liquid_mH7rDB",
         "f716c047-68f2-43c4-a711-0f40b3d23479",
         "a778d8d8-1d0e-4d5c-b6b9-2f340752528e",
         "ffc825cd-e7df-4b25-83ec-9bb52361a38c",
