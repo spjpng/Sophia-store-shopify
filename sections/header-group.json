@@ -17,7 +17,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "LIMITED LAUNCH PRICE - ENDS @ 12AM!",
+            "text": "LIMITED LAUNCH PRICE ENDS @ 12AM!",
             "link": ""
           }
         }
